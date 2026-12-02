@@ -13,7 +13,7 @@
     <link rel="icon" type="image/svg+xml" href="static/images/mirrorworld-mark.svg?v=2">
     <link rel="apple-touch-icon" href="static/images/mirrorworld-mark.svg?v=2">
     <title>MirrorWorld: Taming Video Diffusion Models for Mirror Reflection Generation</title>
-    <link rel="stylesheet" href="styles.css?v=hero-dim-1">
+    <link rel="stylesheet" href="styles.css?v=framework-2">
     <script>document.documentElement.classList.add('js');</script>
     <script src="script.js?v=hero-dim-1" defer></script>
   </head>
@@ -83,7 +83,7 @@
           <article class="overview-abstract reveal" aria-labelledby="abstract-title">
             <h3 id="abstract-title">Abstract</h3>
             <p class="abstract-copy full-abstract">
-              Recent advances in video diffusion models (VDMs) have enabled high-fidelity video synthesis. However, generating mirror reflections remains challenging because the content within a mirror must remain consistent with the surrounding scene. Existing VDMs are not specifically designed to model scene-to-mirror relationships, which can lead to reflections with incorrect content or inconsistent spatial arrangements. We observe that mirror reflection generation involves two complementary challenges: determining what scene content should be reflected and how the reflected content should be spatially arranged within the mirror region. Motivated by this observation, we propose <mark>MirrorWorld</mark>, a reflection-aware video inpainting framework that models scene-to-mirror relationships during generation. Specifically, we introduce <mark>Semantic Relation Distillation (SRD)</mark>, which transfers relational information from a frozen visual foundation model to encourage semantic associations between visible scene content and mirror regions. We further propose <mark>Geometric Transformation Alignment (GTA)</mark>, which learns a transformation that guides the spatial arrangement of reflected content. The two components play complementary roles, with SRD modeling <mark>what should be reflected</mark> and GTA modeling <mark>how it should be arranged</mark>. To facilitate research on this problem, we construct a benchmark for video mirror reflection generation by repurposing four existing video mirror datasets into a unified reflection reconstruction task. Experimental results show that MirrorWorld achieves improved reflection reconstruction quality over representative image-based reflection generation methods and strong video inpainting baselines.
+              Recent advances in video diffusion models (VDMs) have enabled high-fidelity video synthesis. However, generating mirror reflections remains challenging because the content within a mirror must remain consistent with the surrounding scene. Existing VDMs are not specifically designed to model scene-to-mirror relationships, and may produce reflections with incorrect content or inconsistent spatial arrangements. To address this, we introduce video mirror reflection generation, a novel task of synthesizing plausible reflections within masked mirror regions. We observe that mirror reflection generation involves two complementary challenges: determining what scene content should be reflected and how the reflected content should be spatially arranged within the mirror region. Motivated by this observation, we propose <mark>MirrorWorld</mark>, a reflection-aware video inpainting framework that models scene-to-mirror relationships during generation. Specifically, we introduce <mark>Semantic Relation Distillation (SRD)</mark>, which transfers relational priors from a frozen visual foundation model to encourage semantic associations between visible scene content and mirror regions. We further propose <mark>Geometric Transformation Alignment (GTA)</mark>, which learns a transformation that guides the spatial arrangement of reflected content. The two components play complementary roles, with SRD modeling <mark>what should be reflected</mark> and GTA modeling <mark>how it should be arranged</mark>. To facilitate research on this problem, we construct the first benchmark for video mirror reflection generation by repurposing four existing video mirror datasets into a unified reflection reconstruction task. Experimental results show that MirrorWorld achieves superior reflection reconstruction quality over representative image-based reflection generation methods and strong video inpainting baselines.
             </p>
           </article>
           <article class="overview-task reveal" aria-labelledby="task-title">
@@ -126,7 +126,7 @@
         </div>
 
         <figure class="paper-figure framework-figure reveal">
-          <img src="static/images/framework.webp" alt="MirrorWorld architecture with Semantic Relation Distillation and Geometric Transformation Alignment" loading="lazy">
+          <img src="static/images/framework.webp?v=2" alt="MirrorWorld architecture with Semantic Relation Distillation and Geometric Transformation Alignment" loading="lazy">
         </figure>
 
         <div class="method-cards">

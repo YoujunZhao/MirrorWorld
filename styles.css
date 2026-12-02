@@ -1062,7 +1062,7 @@ a.button:hover {
 }
 
 .framework-figure {
-  width: min(78%, 860px);
+  width: min(100%, 1040px);
   margin-top: 58px;
   margin-right: auto;
   margin-left: auto;

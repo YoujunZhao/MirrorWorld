@@ -562,7 +562,7 @@ class SiteContractTests(unittest.TestCase):
             abstract_text,
         )
         self.assertIn(
-            "Experimental results show that MirrorWorld achieves improved reflection reconstruction quality over representative image-based reflection generation methods and strong video inpainting baselines.",
+            "Experimental results show that MirrorWorld achieves superior reflection reconstruction quality over representative image-based reflection generation methods and strong video inpainting baselines.",
             abstract_text,
         )
 
@@ -589,7 +589,7 @@ class SiteContractTests(unittest.TestCase):
             "The benchmark sentence should remain regular-weight text",
         )
         self.assertFalse(
-            any("Experimental results show that MirrorWorld achieves improved reflection reconstruction quality" in item for item in highlighted),
+            any("Experimental results show that MirrorWorld achieves superior reflection reconstruction quality" in item for item in highlighted),
             "The experimental-results sentence should remain regular-weight text",
         )
 
